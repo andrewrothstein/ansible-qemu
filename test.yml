@@ -3,3 +3,11 @@
   hosts: all
   roles:
     - role: '{{ playbook_dir }}'
+  tasks:
+    - name: Executing 'qemu-img --version'
+      ansible.builtin.command: qemu-img --version
+      changed_when: false
+      register: qemu_test_output
+    - name: Output from 'qemu-img --version'
+      ansible.builtin.debug:
+        msg: '{{ qemu_test_output.stdout }}'

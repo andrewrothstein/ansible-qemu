@@ -1,0 +1,4 @@
+---
+qemu_os_pkgs:
+  - qemu-img
+  - qemu-system-{{ ansible_facts["architecture"] }}
