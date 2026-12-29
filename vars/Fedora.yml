@@ -1,3 +1,4 @@
 ---
-qemu_os_pkg:
-  - '@virtualization'
+qemu_os_pkgs:
+  - qemu-kvm
+  - qemu-img
